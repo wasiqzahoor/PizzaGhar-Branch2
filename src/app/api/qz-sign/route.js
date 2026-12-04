@@ -12,7 +12,9 @@ export async function POST(req) {
     return Response.json({ error: auth.error }, { status: auth.status });
   }
 
-  const key = process.env.QZ_PRIVATE_KEY;
+  const key = (process.env.QZ_PRIVATE_KEY || "")
+    .replace(/\\n/g, "\n")
+    .trim();
   if (!key) {
     return Response.json({ error: "QZ signing key not configured." }, { status: 500 });
   }
