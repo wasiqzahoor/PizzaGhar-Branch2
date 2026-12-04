@@ -72,6 +72,14 @@ export default function RoleSelection() {
             Login as Chef
           </button>
 
+          {/* NEW BUTTON */}
+          <button
+            onClick={() => router.push("/admin-register")}
+            className="w-full bg-red-500 hover:bg-red-600 transition p-4 rounded-xl text-white font-medium mt-4"
+          >
+            Register Restaurant (Admin)
+          </button>
+
           {/* Footer */}
           <p className="mt-8 text-sm text-gray-400">
             POS Developed by{" "}
