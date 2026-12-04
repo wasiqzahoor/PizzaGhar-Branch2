@@ -29,11 +29,14 @@ export function buildBillHtml({ data, logo, totalQty, totalItems }) {
   <title>PizzaGhar Receipt</title>
   <style>
     @page { size: 80mm auto; margin: 0; }
+    html, body { margin: 0; padding: 0; }
     body {
-      width: 80mm;
+      width: 100%;
+      max-width: 80mm;
+      margin: 0 auto;
       box-sizing: border-box;
-      font-family: monospace;
       padding: 6px;
+      font-family: monospace;
       font-size: 12px;
       font-weight: bold;
       color: #000;
