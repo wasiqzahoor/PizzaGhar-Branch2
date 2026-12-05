@@ -112,7 +112,7 @@ export default function Sidebar({ closeSidebar, collapsed = false, onToggle }) {
           </span>
         ) : (
           <span className="text-red-500 font-extrabold text-xl tracking-wide truncate select-none">
-            PIZZA GHAR
+            Pizza Ghar Branch 2
           </span>
         )}
 
