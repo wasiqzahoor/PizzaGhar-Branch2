@@ -177,7 +177,7 @@ title="Total Orders"
 value={stats.totalOrders}
 change={pctText(stats.trends?.orders)}
 changeColor={pctColor(stats.trends?.orders)}
-icon={<ShoppingBag className="text-orange-500"/>}
+icon={<ShoppingBag className="text-orange-400"/>}
 />
 
 <StatCard
@@ -208,7 +208,7 @@ icon={<Users className="text-blue-500"/>}
 onClick={()=>setRange("daily")}
 className={`px-3 py-1 rounded ${
 range==="daily"
-? "bg-orange-500 text-white"
+? "bg-orange-400 text-white"
 : "bg-gray-200"
 }`}
 >
@@ -219,7 +219,7 @@ Daily
 onClick={()=>setRange("week")}
 className={`px-3 py-1 rounded ${
 range==="week"
-? "bg-orange-500 text-white"
+? "bg-orange-400 text-white"
 : "bg-gray-200"
 }`}
 >
@@ -230,7 +230,7 @@ Week
 onClick={()=>setRange("month")}
 className={`px-3 py-1 rounded ${
 range==="month"
-? "bg-orange-500 text-white"
+? "bg-orange-400 text-white"
 : "bg-gray-200"
 }`}
 >
@@ -241,7 +241,7 @@ Month
 onClick={()=>setRange("year")}
 className={`px-3 py-1 rounded ${
 range==="year"
-? "bg-orange-500 text-white"
+? "bg-orange-400 text-white"
 : "bg-gray-200"
 }`}
 >
@@ -306,7 +306,7 @@ Ingredient Consumption Report
 onClick={()=>setConsumptionRange("daily")}
 className={`px-3 py-1 rounded ${
 consumptionRange==="daily"
-? "bg-orange-500 text-white"
+? "bg-orange-400 text-white"
 : "bg-gray-200"
 }`}
 >
@@ -317,7 +317,7 @@ Daily
 onClick={()=>setConsumptionRange("week")}
 className={`px-3 py-1 rounded ${
 consumptionRange==="week"
-? "bg-orange-500 text-white"
+? "bg-orange-400 text-white"
 : "bg-gray-200"
 }`}
 >
@@ -328,7 +328,7 @@ Week
 onClick={()=>setConsumptionRange("month")}
 className={`px-3 py-1 rounded ${
 consumptionRange==="month"
-? "bg-orange-500 text-white"
+? "bg-orange-400 text-white"
 : "bg-gray-200"
 }`}
 >
@@ -339,7 +339,7 @@ Month
 onClick={()=>setConsumptionRange("year")}
 className={`px-3 py-1 rounded ${
 consumptionRange==="year"
-? "bg-orange-500 text-white"
+? "bg-orange-400 text-white"
 : "bg-gray-200"
 }`}
 >

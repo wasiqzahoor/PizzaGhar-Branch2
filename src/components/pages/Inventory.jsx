@@ -222,7 +222,7 @@ export default function Inventory({ initialData = null }) {
                   });
                   setShowModal(true);
                 }}
-                className="flex items-center gap-2 px-5 py-2 bg-orange-500 text-white rounded-xl shrink-0"
+                className="flex items-center gap-2 px-5 py-2 bg-orange-400 text-white rounded-xl shrink-0"
               >
                 <Plus size={16} /> Add Item
               </button>

@@ -125,7 +125,7 @@ export default function GlobalPopup() {
                 className={`p-2 rounded-full ${
                   confirmState.danger
                     ? "bg-red-100 text-red-500"
-                    : "bg-orange-100 text-orange-500"
+                    : "bg-orange-100 text-orange-400"
                 }`}
               >
                 <AlertTriangle size={22} />
@@ -152,7 +152,7 @@ export default function GlobalPopup() {
                 className={`px-5 py-2 rounded-lg text-white text-sm font-medium transition ${
                   confirmState.danger
                     ? "bg-red-500 hover:bg-red-600"
-                    : "bg-orange-500 hover:bg-orange-600"
+                    : "bg-orange-400 hover:bg-orange-500"
                 }`}
               >
                 Yes

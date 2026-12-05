@@ -168,7 +168,7 @@ export default function Reports({ initialStats = null, initialConsumption = null
                 key={r}
                 onClick={() => setRange(r)}
                 className={`px-4 py-2 rounded-xl ${
-                  range === r ? "bg-orange-500 text-white" : "bg-gray-100"
+                  range === r ? "bg-orange-400 text-white" : "bg-gray-100"
                 }`}
               >
                 {r === "day" ? "Today" : r === "week" ? "Last 7 Days" : r}
@@ -195,7 +195,7 @@ export default function Reports({ initialStats = null, initialConsumption = null
 
           <button
             onClick={downloadPDF}
-            className="flex items-center gap-2 px-5 py-2 bg-orange-600 text-white rounded-xl"
+            className="flex items-center gap-2 px-5 py-2 bg-orange-500 text-white rounded-xl"
           >
             <Download size={16} />
             Export PDF

@@ -159,7 +159,7 @@ export default function AdminUsers({ initialUsers = null }) {
           </select>
           <button
             onClick={addUser}
-            className="bg-orange-500 text-white rounded flex items-center justify-center gap-2"
+            className="bg-orange-400 text-white rounded flex items-center justify-center gap-2"
           >
             <Plus size={16} /> Add
           </button>

@@ -480,7 +480,7 @@ export default function Orders({ initialOrders = null }) {
                 onClick={() => setTypeFilter(typeFilter === t ? "all" : t)}
                 className={`px-4 py-2 rounded-lg text-sm transition ${
                   typeFilter === t
-                    ? "bg-orange-500 text-white"
+                    ? "bg-orange-400 text-white"
                     : "bg-gray-200 hover:bg-gray-300"
                 }`}
               >
@@ -618,7 +618,7 @@ export default function Orders({ initialOrders = null }) {
                       {(isChef || isCashier || isAdmin) && (
                         <Printer
                           size={15}
-                          className="cursor-pointer hover:text-orange-600"
+                          className="cursor-pointer hover:text-orange-500"
                           onClick={() => handlePrint(order.id)}
                         />
                       )}

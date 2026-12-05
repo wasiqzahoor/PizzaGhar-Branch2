@@ -111,7 +111,7 @@ export default function Sidebar({ closeSidebar, collapsed = false, onToggle }) {
             GHAR
           </span>
         ) : (
-          <span className="text-red-500 font-extrabold text-xl tracking-wide truncate select-none">
+          <span className="text-red-500 font-extrabold text-base tracking-wide whitespace-nowrap select-none">
             Pizza Ghar Branch 2
           </span>
         )}
@@ -139,7 +139,7 @@ export default function Sidebar({ closeSidebar, collapsed = false, onToggle }) {
                 title={collapsed ? item.name : undefined}
                 className={`flex items-center gap-3 p-3 rounded-xl cursor-pointer transition ${
                   collapsed ? "justify-center" : ""
-                } ${isActive ? "bg-orange-500 text-white" : "hover:bg-gray-800"}`}
+                } ${isActive ? "bg-orange-400 text-white" : "hover:bg-gray-800"}`}
               >
                 <item.icon size={18} className="shrink-0" />
                 {!collapsed && <span className="truncate">{item.name}</span>}
@@ -168,7 +168,7 @@ export default function Sidebar({ closeSidebar, collapsed = false, onToggle }) {
               href="https://www.newaitechsofts.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-orange-400 hover:text-orange-300 hover:underline"
+              className="text-orange-300 hover:text-orange-200 hover:underline"
             >
               NewAiTechSofts PVT LTD
             </a>

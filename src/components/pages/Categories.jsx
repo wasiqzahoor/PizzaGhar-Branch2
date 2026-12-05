@@ -122,7 +122,7 @@ onKeyDown={(e)=>{ if(e.key==="Enter") addCategory(); }}
 
 <button
 onClick={addCategory}
-className="bg-orange-500 hover:bg-orange-600 transition text-white px-4 py-2 rounded-lg flex items-center justify-center gap-2"
+className="bg-orange-400 hover:bg-orange-500 transition text-white px-4 py-2 rounded-lg flex items-center justify-center gap-2"
 >
 
 <Plus size={18}/>
@@ -227,7 +227,7 @@ className="w-full border p-2 rounded mb-4"
 
 <button
 onClick={updateCategory}
-className="bg-orange-500 hover:bg-orange-600 transition text-white px-4 py-2 rounded-lg w-full"
+className="bg-orange-400 hover:bg-orange-500 transition text-white px-4 py-2 rounded-lg w-full"
 >
 
 Update Category

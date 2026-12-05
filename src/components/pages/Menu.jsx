@@ -226,7 +226,7 @@ onClick={()=>{
 setEditingItem(null);
 setShowModal(true);
 }}
-className="bg-orange-500 text-white px-4 py-2 rounded-xl flex gap-2 justify-center items-center hover:bg-orange-600"
+className="bg-orange-400 text-white px-4 py-2 rounded-xl flex gap-2 justify-center items-center hover:bg-orange-500"
 >
 <Plus size={18}/>
 Add Product
@@ -256,7 +256,7 @@ key={cat}
 onClick={()=>setSelectedCategory(cat)}
 className={`px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl text-sm sm:text-base transition ${
 selectedCategory === cat
-? "bg-orange-500 text-white"
+? "bg-orange-400 text-white"
 : "bg-gray-200 hover:bg-gray-300"
 }`}
 >
@@ -414,7 +414,7 @@ setForm({...form,image:e.target.files[0]})
 
 <button
 onClick={handleAdd}
-className="bg-orange-500 text-white px-4 py-2 rounded w-full hover:bg-orange-600"
+className="bg-orange-400 text-white px-4 py-2 rounded w-full hover:bg-orange-500"
 >
 {editingItem ? "Update Product":"Add Product"}
 </button>

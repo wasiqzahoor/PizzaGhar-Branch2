@@ -443,7 +443,7 @@ setOrderType("Dine In");
               key={cat}
               onClick={() => setSelectedCategory(cat)}
               className={`px-4 py-2 rounded-full text-sm ${selectedCategory === cat
-                ? "bg-orange-500 text-white"
+                ? "bg-orange-400 text-white"
                 : "bg-white shadow"
                 }`}
             >
@@ -469,7 +469,7 @@ height="400"
 className="h-40 w-full object-cover"
 />
               <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center">
-                <div className="bg-orange-500 p-4 rounded-full text-white">
+                <div className="bg-orange-400 p-4 rounded-full text-white">
                   <Plus size={28} />
                 </div>
               </div>
@@ -539,7 +539,7 @@ className="h-40 w-full object-cover"
               key={type}
               onClick={() => setOrderType(type)}
               className={`py-2 rounded-lg border text-sm ${orderType === type
-                ? "bg-orange-500 text-white"
+                ? "bg-orange-400 text-white"
                 : "bg-white"
                 }`}
             >
@@ -623,7 +623,7 @@ className="h-40 w-full object-cover"
               key={method}
               onClick={() => setPaymentMethod(method)}
               className={`py-2 rounded-lg border text-sm ${paymentMethod === method
-                ? "bg-orange-500 text-white"
+                ? "bg-orange-400 text-white"
                 : "bg-white"
                 }`}
             >
@@ -634,7 +634,7 @@ className="h-40 w-full object-cover"
 
         <button
           onClick={saveOrder}
-          className="mt-6 bg-orange-500 text-white py-3 rounded-xl"
+          className="mt-6 bg-orange-400 text-white py-3 rounded-xl"
         >
           Charge Rs {total.toFixed(0)}
         </button>
