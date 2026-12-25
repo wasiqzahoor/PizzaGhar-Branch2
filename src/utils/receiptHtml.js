@@ -79,7 +79,7 @@ export function buildBillHtml({ data, logo, totalQty, totalItems }) {
     <img src="${logo}" class="logo" alt="Pizza Ghar Logo" />
   </div>
 
-  <div class="center small">Orders @ 0330-5278777</div>
+  <div class="center small">Orders @ +92 315 0739777</div>
 
   <div class="line"></div>
 
